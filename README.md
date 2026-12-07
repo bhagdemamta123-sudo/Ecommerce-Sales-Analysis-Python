@@ -30,7 +30,7 @@ Without proper analysis, it can be difficult to identify profitable products, un
 - Seaborn
 
 ## Repository Structure
-
+```text
 Ecommerce-Sales-Analysis-Python/
 │
 ├── Data/
@@ -42,6 +42,7 @@ Ecommerce-Sales-Analysis-Python/
 │
 ├── README.md
 └── requirements.txt
+```
 
 ## Project Workflow
 - ### Data loading and inspection
