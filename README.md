@@ -51,7 +51,7 @@ Without proper analysis, it can be difficult to identify profitable products, un
 
 ## Key Business KPIs
 
-   Metric                   Result
+  | Metric |               | Result |
 
  Total Sales               ₹437,771 
  Total Profit               ₹36,963 
