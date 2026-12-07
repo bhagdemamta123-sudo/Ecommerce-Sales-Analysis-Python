@@ -29,6 +29,23 @@ Without proper analysis, it can be difficult to identify profitable products, un
 - Matplotlib
 - Seaborn
 
+## Repository Structure
+
+```text
+Ecommerce-Sales-Analysis-Python/
+│
+├── Data/
+│   ├── Orders.csv
+│   └── Details.csv
+│
+├── Notebooks/
+│   └── Ecommerce_Sales_Analysis.ipynb
+│
+├── README.md
+│
+└── requirements.txt
+```
+
 ## Project Workflow
 - ### Data loading and inspection
             Load the datasets and review their structure, columns and data types.
