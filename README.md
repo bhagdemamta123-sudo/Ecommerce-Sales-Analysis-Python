@@ -31,7 +31,6 @@ Without proper analysis, it can be difficult to identify profitable products, un
 
 ## Repository Structure
 
-```text
 Ecommerce-Sales-Analysis-Python/
 │
 ├── Data/
@@ -42,9 +41,7 @@ Ecommerce-Sales-Analysis-Python/
 │   └── Ecommerce_Sales_Analysis.ipynb
 │
 ├── README.md
-│
 └── requirements.txt
-```
 
 ## Project Workflow
 - ### Data loading and inspection
