@@ -69,9 +69,9 @@ Without proper analysis, it can be difficult to identify profitable products, un
 
 ## RFM Analysis
 RFM analysis evaluates customers using three measures:
-- Recency: How recently a customer made a purchase.
-- Frequency: How often a customer made purchases.
-- Monetary: How much a customer spent.
+- Recency   : How recently a customer made a purchase.
+- Frequency : How often a customer made purchases.
+- Monetary  : How much a customer spent.
 The analysis helps distinguish valuable, loyal, recent and potentially inactive customers and can support more targeted marketing decisions.
 
 ## Requirements
