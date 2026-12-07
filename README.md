@@ -51,14 +51,14 @@ Without proper analysis, it can be difficult to identify profitable products, un
 
 ## Key Business KPIs
 
-  | Metric |               | Result |
-
- Total Sales               ₹437,771 
- Total Profit               ₹36,963 
- Total Quantity Sold          5,615
- Total Orders                   500
- Average Order Value (AOV)  ₹875.54
- Profit Margin                 8.44% 
+  | Metric | Result |
+|---|---:|
+| Total Sales | ₹437,771 |
+| Total Profit | ₹36,963 |
+| Total Quantity Sold | 5,615 |
+| Total Orders | 500 |
+| Average Order Value (AOV) | ₹875.54 |
+| Profit Margin | 8.44% |
 
 ## Key Findings
 - Electronics recorded the highest sales among the categories, at ₹166,267.
