@@ -41,7 +41,6 @@ Ecommerce-Sales-Analysis-Python/
 │   └── Ecommerce_Sales_Analysis.ipynb
 │
 ├── README.md
-└── requirements.txt
 ```
 
 ## Project Workflow
