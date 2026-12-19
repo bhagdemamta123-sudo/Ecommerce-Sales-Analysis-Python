@@ -89,6 +89,9 @@ RFM analysis evaluates customers using three measures:
 - Monetary  : How much a customer spent.
 The analysis helps distinguish valuable, loyal, recent and potentially inactive customers and can support more targeted marketing decisions.
 
+## Future Scope
+ Develop an interactive Power BI dashboard to visualize key sales metrics, profit trends, product performance, geographical sales and RFM-based customer segments.  This will make the analysis easier to explore and support data-driven business decisions.
+
 ## Requirements
  The main Python libraries used in this project are listed below :
  - pandas
